@@ -1,28 +1,28 @@
 {
   "attribute_counts": {
-    "absentee": 71,
-    "entity_owned": 26,
-    "out_of_state": 12
+    "absentee": 99,
+    "entity_owned": 42,
+    "out_of_state": 24
   },
   "build_label": "PARTIAL_BUILD",
   "county": "Shelby County",
   "deal_path_distribution": {
     "messy_title": 2,
-    "sub_to": 21,
-    "wholesale": 207
+    "sub_to": 22,
+    "wholesale": 230
   },
   "enrichment_breakdown": {
-    "ENRICHED": 125,
-    "UNENRICHED": 116
+    "ENRICHED": 142,
+    "UNENRICHED": 123
   },
-  "generated_at": "2026-12-23T18:20:28Z",
-  "lead_total": 241,
+  "generated_at": "2026-12-25T00:22:24Z",
+  "lead_total": 265,
   "mode": "production",
   "pattern_counts": {
     "estate": 30,
     "eviction": 8,
-    "foreclosure": 55,
-    "lien": 26,
+    "foreclosure": 57,
+    "lien": 47,
     "tax": 90,
     "title_issue": 2
   },
@@ -248,28 +248,30 @@
       "display_address_street": "1517 COURT AVE",
       "display_address_zip": "38104",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
+      "display_is_absentee_owner": true,
       "display_is_out_of_state_owner": false,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "RINEHART CASHONA",
-      "display_owner_mailing": "1517 COURT AVE, MEMPHIS, TN 38104",
-      "display_owner_mailing_address": "1517 COURT AVE",
-      "display_owner_mailing_city": "MEMPHIS",
+      "display_owner": "BANK OF BARTLETT",
+      "display_owner_mailing": "6281 STAGE RD, BARTLETT, TN 38134",
+      "display_owner_mailing_address": "6281 STAGE RD",
+      "display_owner_mailing_city": "BARTLETT",
       "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38104",
+      "display_owner_mailing_zip": "38134",
       "display_owner_type": "INDIVIDUAL",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 3,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -285,10 +287,76 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_d361f805a92dae17",
+      "score_reasons": [
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_0023368aa36f19f0",
       "stack_contrib_patterns": [],
       "stack_depth": 0
+    },
+    {
+      "display_address": "5 S AUBURNDALE ST, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "5 S AUBURNDALE ST",
+      "display_address_zip": "38104",
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "appointment_of_substitute_trustee"
+      ],
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "MONTGOMERY JULIE AND DAN WOOD",
+      "display_owner_mailing": "5 S AUBURNDALE ST, MEMPHIS, TN 38104",
+      "display_owner_mailing_address": "5 S AUBURNDALE ST",
+      "display_owner_mailing_city": "MEMPHIS",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38104",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "display_score": 0,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_017045  00003",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "017045  00003",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110539"
+      ],
+      "review_flags": [],
+      "score_reasons": [],
+      "scored_lead_id": "scored_eb72ba19a15e1666",
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "stack_depth": 1
     },
     {
       "display_address": "1041 RANDLE ST, MEMPHIS, TN",
@@ -755,29 +823,30 @@
       "display_address_zip": "38114",
       "display_assessed_value": null,
       "display_attributes": [
-        "entity_owned"
+        "absentee",
+        "out_of_state"
       ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "1811 FOSTER AVE INC",
-      "display_owner_mailing": "1811 FOSTER AVE, MEMPHIS, TN 38114",
-      "display_owner_mailing_address": "1811 FOSTER AVE",
-      "display_owner_mailing_city": "MEMPHIS",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38114",
+      "display_owner": "PACIFIC LIFE INSURANCE CO",
+      "display_owner_mailing": "314 S FRANKLIN ST, TITUSVILLE, PA 16354",
+      "display_owner_mailing_address": "314 S FRANKLIN ST",
+      "display_owner_mailing_city": "TITUSVILLE",
+      "display_owner_mailing_state": "PA",
+      "display_owner_mailing_zip": "16354",
       "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 2,
+      "display_score": 5,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -795,11 +864,11 @@
       ],
       "score_reasons": [
         {
-          "delta": 2,
+          "delta": 5,
           "factor": "attribute_bonus"
         }
       ],
-      "scored_lead_id": "scored_cd2891b039963e68",
+      "scored_lead_id": "scored_e5b0cac4fa28807e",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -810,28 +879,32 @@
       "display_address_street": "1572 CAMERON ST",
       "display_address_zip": "38106",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned",
+        "out_of_state"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "ISBY DANIEL III",
-      "display_owner_mailing": "1572 CAMERON ST, MEMPHIS, TN 38109",
-      "display_owner_mailing_address": "1572 CAMERON ST",
-      "display_owner_mailing_city": "MEMPHIS",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38109",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner": "PARK PLACE SECURITIES INC",
+      "display_owner_mailing": "75 BEATTIE PL, GREENVILLE, SC 29601",
+      "display_owner_mailing_address": "75 BEATTIE PL",
+      "display_owner_mailing_city": "GREENVILLE",
+      "display_owner_mailing_state": "SC",
+      "display_owner_mailing_zip": "29601",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 7,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -847,8 +920,13 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_5d0f631b60fdda00",
+      "score_reasons": [
+        {
+          "delta": 7,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_766e1aab5794828d",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -1098,28 +1176,32 @@
       "display_address_street": "912 CHATWOOD ST",
       "display_address_zip": "38122",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned",
+        "out_of_state"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "COREY ANNA E",
-      "display_owner_mailing": "912 CHATWOOD ST, MEMPHIS, TN 38122",
-      "display_owner_mailing_address": "912 CHATWOOD ST",
-      "display_owner_mailing_city": "MEMPHIS",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38122",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner": "DEBONAIRE INVESTMENTS LLC",
+      "display_owner_mailing": "1353 N MARTEL AVE, LOS ANGELES, CA 90046",
+      "display_owner_mailing_address": "1353 N MARTEL AVE",
+      "display_owner_mailing_city": "LOS ANGELES",
+      "display_owner_mailing_state": "CA",
+      "display_owner_mailing_zip": "90046",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 7,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -1135,8 +1217,13 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_c88282be1d672758",
+      "score_reasons": [
+        {
+          "delta": 7,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_1a58999f442a5588",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -2066,6 +2153,72 @@
       "stack_depth": 1
     },
     {
+      "display_address": "4809 SHADY GROVE RD, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "4809 SHADY GROVE RD",
+      "display_address_zip": "38117",
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "GILL MISUE L GILL MYLES P",
+      "display_owner_mailing": "4809 SHADY GROVE RD, MEMPHIS, TN 38117",
+      "display_owner_mailing_address": "4809 SHADY GROVE RD",
+      "display_owner_mailing_city": "MEMPHIS",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38117",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 30,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_056014  00002",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "056014  00002",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110724"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        }
+      ],
+      "scored_lead_id": "scored_715ff23c6a1ce1aa",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
       "display_address": "3540 WILSHIRE RD, MEMPHIS, TN",
       "display_address_city": "MEMPHIS",
       "display_address_state": "TN",
@@ -2431,28 +2584,31 @@
       "display_address_street": "1603 BALL RD",
       "display_address_zip": "38106",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
+      "display_is_absentee_owner": true,
       "display_is_out_of_state_owner": false,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "JAMISON ROOSEVELT SR",
-      "display_owner_mailing": "1603 BALL RD, MEMPHIS, TN 38114",
-      "display_owner_mailing_address": "1603 BALL RD",
-      "display_owner_mailing_city": "MEMPHIS",
+      "display_owner": "PLEASANT ROYAL HOMES LLC",
+      "display_owner_mailing": "205 WINDBROOK DR, COLLIERVILLE, TN 38017",
+      "display_owner_mailing_address": "205 WINDBROOK DR",
+      "display_owner_mailing_city": "COLLIERVILLE",
       "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38114",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner_mailing_zip": "38017",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 5,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -2468,10 +2624,89 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_6c46134472ef629a",
+      "score_reasons": [
+        {
+          "delta": 5,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_7ad8decc574e5c1b",
       "stack_contrib_patterns": [],
       "stack_depth": 0
+    },
+    {
+      "display_address": "1780 NONCONNAH BLVD, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "1780 NONCONNAH BLVD",
+      "display_address_zip": "38132",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee",
+        "entity_owned",
+        "out_of_state"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "EVERLINE COATINGS AND SERVICES MID SOUTH TAKO LLC",
+      "display_owner_mailing": "1717 MCKINNEY AVE, DALLAS, TX 75202",
+      "display_owner_mailing_address": "1717 MCKINNEY AVE",
+      "display_owner_mailing_city": "DALLAS",
+      "display_owner_mailing_state": "TX",
+      "display_owner_mailing_zip": "75202",
+      "display_owner_type": "ENTITY",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 37,
+      "display_tier": "Low",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_060222  00345",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "060222  00345",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110750"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 7,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_31ed55e6da7b0eff",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
     },
     {
       "display_address": "1000 ETHEL ST, MEMPHIS, TN",
@@ -3174,28 +3409,32 @@
       "display_address_street": "4702 COTTONWOOD RD",
       "display_address_zip": "38118",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned",
+        "out_of_state"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "RILEY DWAN",
-      "display_owner_mailing": "4702 COTTONWOOD RD, MEMPHIS, TN 38118",
-      "display_owner_mailing_address": "4702 COTTONWOOD RD",
-      "display_owner_mailing_city": "MEMPHIS",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38118",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner": "WBL SPO II LLC",
+      "display_owner_mailing": "150 CLEARBROOK RD, ELMSFORD, NY 10523",
+      "display_owner_mailing_address": "150 CLEARBROOK RD",
+      "display_owner_mailing_city": "ELMSFORD",
+      "display_owner_mailing_state": "NY",
+      "display_owner_mailing_zip": "10523",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 7,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -3211,8 +3450,13 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_f344b74b6b7fc880",
+      "score_reasons": [
+        {
+          "delta": 7,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_a55397b94cf4c380",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -3613,28 +3857,31 @@
       "display_address_street": "3567 LANETTE RD",
       "display_address_zip": "38109",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "out_of_state"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "YOUNG CALVIN",
-      "display_owner_mailing": "3567 LANETTE RD, MEMPHIS, TN 38109",
-      "display_owner_mailing_address": "3567 LANETTE RD",
-      "display_owner_mailing_city": "MEMPHIS",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38109",
+      "display_owner": "REGIONS BANK",
+      "display_owner_mailing": "0 PO BOX 18001, HATTIESBURG, MS 39404",
+      "display_owner_mailing_address": "0 PO BOX 18001",
+      "display_owner_mailing_city": "HATTIESBURG",
+      "display_owner_mailing_state": "MS",
+      "display_owner_mailing_zip": "39404",
       "display_owner_type": "INDIVIDUAL",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 5,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -3650,8 +3897,13 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_d12163eef3586475",
+      "score_reasons": [
+        {
+          "delta": 5,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_8143027d61d538a6",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -3996,12 +4248,12 @@
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "PAYNE PREMIER PROPERTIES LLC",
-      "display_owner_mailing": "150 S SANGA RD, CORDOVA, TN 38018",
-      "display_owner_mailing_address": "150 S SANGA RD",
-      "display_owner_mailing_city": "CORDOVA",
+      "display_owner": "AVALON CAPITAL LLC",
+      "display_owner_mailing": "1035 OAKHAVEN RD, MEMPHIS, TN 38119",
+      "display_owner_mailing_address": "1035 OAKHAVEN RD",
+      "display_owner_mailing_city": "MEMPHIS",
       "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38018",
+      "display_owner_mailing_zip": "38119",
       "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
@@ -4038,28 +4290,32 @@
       "display_address_street": "980 CHAMBLISS RD",
       "display_address_zip": "38116",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned",
+        "out_of_state"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "GREEN JESSIE",
-      "display_owner_mailing": "980 CHAMBLISS RD, MEMPHIS, TN 38116",
-      "display_owner_mailing_address": "980 CHAMBLISS RD",
-      "display_owner_mailing_city": "MEMPHIS",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38116",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner": "DEBONAIRE INVESTMENTS LLC S TR",
+      "display_owner_mailing": "1353 MARTEL AVE, LOS ANGELES, CA 90046",
+      "display_owner_mailing_address": "1353 MARTEL AVE",
+      "display_owner_mailing_city": "LOS ANGELES",
+      "display_owner_mailing_state": "CA",
+      "display_owner_mailing_zip": "90046",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 7,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -4075,8 +4331,13 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_57af59db724a9c41",
+      "score_reasons": [
+        {
+          "delta": 7,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_f9baafb1bd4ae285",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -4929,13 +5190,15 @@
       "stack_depth": 1
     },
     {
-      "display_address": "4408 HOWARDCREST DR, MEMPHIS, TN",
+      "display_address": "6101 SHELBY OAKS DR, MEMPHIS, TN",
       "display_address_city": "MEMPHIS",
       "display_address_state": "TN",
-      "display_address_street": "4408 HOWARDCREST DR",
-      "display_address_zip": "38128",
+      "display_address_street": "6101 SHELBY OAKS DR",
+      "display_address_zip": "38134",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "entity_owned"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
@@ -4947,16 +5210,73 @@
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "MORRIS SHEMIA",
-      "display_owner_mailing": "4408 HOWARDCREST DR, MEMPHIS, TN 38128",
-      "display_owner_mailing_address": "4408 HOWARDCREST DR",
+      "display_owner": "SQA MAHADEV LLC",
+      "display_owner_mailing": "6101 SHELBY OAKS DR, MEMPHIS, TN 38134",
+      "display_owner_mailing_address": "6101 SHELBY OAKS DR",
       "display_owner_mailing_city": "MEMPHIS",
       "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38128",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner_mailing_zip": "38134",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 2,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_089044  00152",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "089044  00152",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110743"
+      ],
+      "review_flags": [
+        "no_pattern_fired"
+      ],
+      "score_reasons": [
+        {
+          "delta": 2,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_13410f89e4cdf1a0",
+      "stack_contrib_patterns": [],
+      "stack_depth": 0
+    },
+    {
+      "display_address": "4408 HOWARDCREST DR, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "4408 HOWARDCREST DR",
+      "display_address_zip": "38128",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee",
+        "entity_owned"
+      ],
+      "display_deal_path_details": [],
+      "display_deal_paths": [],
+      "display_doc_types": [
+        "sub_trustees_deed"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_match_confidence": 0,
+      "display_owner": "MAINSTAY HOMES LLC",
+      "display_owner_mailing": "1175 VICKERY LN, CORDOVA, TN 38016",
+      "display_owner_mailing_address": "1175 VICKERY LN",
+      "display_owner_mailing_city": "CORDOVA",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38016",
+      "display_owner_type": "ENTITY",
+      "display_pattern_set": [],
+      "display_patterns": [],
+      "display_score": 5,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -4972,10 +5292,87 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_2369c3f40aa40231",
+      "score_reasons": [
+        {
+          "delta": 5,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_6cb23203d5818dae",
       "stack_contrib_patterns": [],
       "stack_depth": 0
+    },
+    {
+      "display_address": "788 CEDAR BRAKE DR, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "788 CEDAR BRAKE DR",
+      "display_address_zip": "38018",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "FROST SAMUEL B",
+      "display_owner_mailing": "788 CEDAR BRAKE DR, CORDOVA, TN 38018",
+      "display_owner_mailing_address": "788 CEDAR BRAKE DR",
+      "display_owner_mailing_city": "CORDOVA",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38018",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_091044  00056",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "091044  00056",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110713"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_f0e1e45919b804e3",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
     },
     {
       "display_address": "8594 SHADY ELM DR, MEMPHIS, TN",
@@ -5046,6 +5443,78 @@
       "scored_lead_id": "scored_ef4b060a86d4906c",
       "stack_contrib_patterns": [
         "tax"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "8301 GROVE CREEK CV, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "8301 GROVE CREEK CV",
+      "display_address_zip": "38018",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "WHITSITT JUDY WHITSITT JR GEORGE C",
+      "display_owner_mailing": "8301 GROVE CREEK CV, CORDOVA, TN 38018",
+      "display_owner_mailing_address": "8301 GROVE CREEK CV",
+      "display_owner_mailing_city": "CORDOVA",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38018",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_091073  00046",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "091073  00046",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110718"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_58c493545fd3c8e0",
+      "stack_contrib_patterns": [
+        "lien"
       ],
       "stack_depth": 1
     },
@@ -5122,78 +5591,6 @@
       "stack_depth": 1
     },
     {
-      "display_address": "15 W VIKING DR, MEMPHIS, TN",
-      "display_address_city": "MEMPHIS",
-      "display_address_state": "TN",
-      "display_address_street": "15 W VIKING DR",
-      "display_address_zip": "38018",
-      "display_assessed_value": null,
-      "display_attributes": [
-        "absentee"
-      ],
-      "display_deal_path_details": [
-        {
-          "confidence": "moderate",
-          "path": "wholesale",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_doc_types": [
-        "judgment_lien"
-      ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
-      "display_last_sale_date": null,
-      "display_last_sale_price": null,
-      "display_lead_status": "APPROVED_FOR_DASHBOARD",
-      "display_match_confidence": 0,
-      "display_owner": "BROWN PATRICIA M",
-      "display_owner_mailing": "15 W VIKING DR, CORDOVA, TN 38018",
-      "display_owner_mailing_address": "15 W VIKING DR",
-      "display_owner_mailing_city": "CORDOVA",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38018",
-      "display_owner_type": "INDIVIDUAL",
-      "display_pattern_set": [
-        "lien"
-      ],
-      "display_patterns": [
-        "lien"
-      ],
-      "display_score": 33,
-      "display_tier": "Archive",
-      "display_title_complexity_tier": "None",
-      "display_year_built": null,
-      "display_years_tax_delinquent": null,
-      "enrichment_status": "ENRICHED",
-      "evidence_ids": [],
-      "lead_id": "lead_parcel_091105  00004",
-      "primary_event_date": "12/22/2026",
-      "primary_parcel_id": "091105  00004",
-      "primary_source_urls": [
-        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110496"
-      ],
-      "review_flags": [],
-      "score_reasons": [
-        {
-          "delta": 30,
-          "factor": "base_JUDGMENT_LIEN"
-        },
-        {
-          "delta": 3,
-          "factor": "attribute_bonus"
-        }
-      ],
-      "scored_lead_id": "scored_1360e5a4708e36c0",
-      "stack_contrib_patterns": [
-        "lien"
-      ],
-      "stack_depth": 1
-    },
-    {
       "display_address": "20 REDTHORN CV, MEMPHIS, TN",
       "display_address_city": "MEMPHIS",
       "display_address_state": "TN",
@@ -5256,28 +5653,31 @@
       "display_address_street": "5872 SUNNY MORNING DR",
       "display_address_zip": "38141",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
+      "display_is_absentee_owner": true,
       "display_is_out_of_state_owner": false,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "STRONG ROSE",
-      "display_owner_mailing": "5872 SUNNY MORNING DR, MEMPHIS, TN 38141",
-      "display_owner_mailing_address": "5872 SUNNY MORNING DR",
+      "display_owner": "TERRACORE DEVELOPMENT GROUP LLC",
+      "display_owner_mailing": "3843 GERMANTOWN RD, MEMPHIS, TN 38125",
+      "display_owner_mailing_address": "3843 GERMANTOWN RD",
       "display_owner_mailing_city": "MEMPHIS",
       "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38141",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner_mailing_zip": "38125",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 5,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -5293,8 +5693,13 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_6feef9d7a4a9590b",
+      "score_reasons": [
+        {
+          "delta": 5,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_ac596fec4c160fef",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -5306,7 +5711,8 @@
       "display_address_zip": "38115",
       "display_assessed_value": null,
       "display_attributes": [
-        "absentee"
+        "absentee",
+        "entity_owned"
       ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
@@ -5319,16 +5725,16 @@
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "WOODS FELSIE",
-      "display_owner_mailing": "2990 HICKORY HILL RD, MEMPHIS, TN 38115",
-      "display_owner_mailing_address": "2990 HICKORY HILL RD",
+      "display_owner": "CAMBRIDGE STATION CONDOMINIUMS",
+      "display_owner_mailing": "5285 FLOWERING PEACH DR, MEMPHIS, TN 38115",
+      "display_owner_mailing_address": "5285 FLOWERING PEACH DR",
       "display_owner_mailing_city": "MEMPHIS",
       "display_owner_mailing_state": "TN",
       "display_owner_mailing_zip": "38115",
       "display_owner_type": "INDIVIDUAL",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 3,
+      "display_score": 5,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -5346,11 +5752,11 @@
       ],
       "score_reasons": [
         {
-          "delta": 3,
+          "delta": 5,
           "factor": "attribute_bonus"
         }
       ],
-      "scored_lead_id": "scored_7b8b6a466b213862",
+      "scored_lead_id": "scored_449071e7865178bb",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -5361,28 +5767,31 @@
       "display_address_street": "4215 WESGATE TRL",
       "display_address_zip": "38141",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
+      "display_is_absentee_owner": true,
       "display_is_out_of_state_owner": false,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "DANIEL KENNETH L AND JAMES R HARDNICK",
-      "display_owner_mailing": "4215 WESGATE TRL, MEMPHIS, TN 38141",
-      "display_owner_mailing_address": "4215 WESGATE TRL",
-      "display_owner_mailing_city": "MEMPHIS",
+      "display_owner": "MAINSTAY HOMES LLC",
+      "display_owner_mailing": "1175 VICKERY LN, CORDOVA, TN 38016",
+      "display_owner_mailing_address": "1175 VICKERY LN",
+      "display_owner_mailing_city": "CORDOVA",
       "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38141",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner_mailing_zip": "38016",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 5,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -5398,10 +5807,88 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_f898fcf2b8fe9adb",
+      "score_reasons": [
+        {
+          "delta": 5,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_a040b144a1785ccb",
       "stack_contrib_patterns": [],
       "stack_depth": 0
+    },
+    {
+      "display_address": "6525 CASTLE CREEK LN, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "6525 CASTLE CREEK LN",
+      "display_address_zip": "38115",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee",
+        "entity_owned"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "JOHDAG LLC",
+      "display_owner_mailing": "310 GERMANTOWN BEND CV, CORDOVA, TN 38018",
+      "display_owner_mailing_address": "310 GERMANTOWN BEND CV",
+      "display_owner_mailing_city": "CORDOVA",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38018",
+      "display_owner_type": "ENTITY",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 35,
+      "display_tier": "Low",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_093514 B00001",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "093514 B00001",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110719"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 5,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_61b41dd81ce7cf4c",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
     },
     {
       "display_address": "3468 BROWNBARK DR, MEMPHIS, TN",
@@ -5547,34 +6034,112 @@
       "stack_depth": 1
     },
     {
+      "display_address": "1825 SAXONY CV, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "1825 SAXONY CV",
+      "display_address_zip": "38016",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "high",
+          "path": "sub_to",
+          "rationale": "Foreclosure paired with bankruptcy stay or absentee owner; subject-to acquisition pattern fits."
+        },
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "sub_to",
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "appointment_of_substitute_trustee"
+      ],
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "FARLEY DEANDRE T AND BARBARA F BURNS",
+      "display_owner_mailing": "1825 SAXONY CV, CORDOVA, TN 38016",
+      "display_owner_mailing_address": "1825 SAXONY CV",
+      "display_owner_mailing_city": "CORDOVA",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38016",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "display_score": 3,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_096506 F00062",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "096506 F00062",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110754"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_ebc1a5ffafd7a332",
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "stack_depth": 1
+    },
+    {
       "display_address": "8690 GRANDBURY PL, MEMPHIS, TN",
       "display_address_city": "MEMPHIS",
       "display_address_state": "TN",
       "display_address_street": "8690 GRANDBURY PL",
       "display_address_zip": "38016",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned",
+        "out_of_state"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "RICKARD BILL T",
-      "display_owner_mailing": "8690 GRANDBURY PL, MEMPHIS, TN 38016",
-      "display_owner_mailing_address": "8690 GRANDBURY PL",
-      "display_owner_mailing_city": "MEMPHIS",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38016",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner": "PENNYMAC LOAN SERVICES LLC",
+      "display_owner_mailing": "3043 TOWNSGATE RD, WESTLAKE VILLAGE, CA 91361",
+      "display_owner_mailing_address": "3043 TOWNSGATE RD",
+      "display_owner_mailing_city": "WESTLAKE VILLAGE",
+      "display_owner_mailing_state": "CA",
+      "display_owner_mailing_zip": "91361",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 7,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -5590,8 +6155,13 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_55919ad3cb22fe39",
+      "score_reasons": [
+        {
+          "delta": 7,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_c630d107b6306222",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -5603,29 +6173,31 @@
       "display_address_zip": "38016",
       "display_assessed_value": null,
       "display_attributes": [
-        "absentee"
+        "absentee",
+        "entity_owned",
+        "out_of_state"
       ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "JAMES WILLIAM",
-      "display_owner_mailing": "2245 MONTEGO DR, CORDOVA, TN 38016",
-      "display_owner_mailing_address": "2245 MONTEGO DR",
-      "display_owner_mailing_city": "CORDOVA",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38016",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner": "PETRA FINANCE LLC",
+      "display_owner_mailing": "115 LASALLE ST, CHICAGO, IL 60603",
+      "display_owner_mailing_address": "115 LASALLE ST",
+      "display_owner_mailing_city": "CHICAGO",
+      "display_owner_mailing_state": "IL",
+      "display_owner_mailing_zip": "60603",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 3,
+      "display_score": 7,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -5643,11 +6215,11 @@
       ],
       "score_reasons": [
         {
-          "delta": 3,
+          "delta": 7,
           "factor": "attribute_bonus"
         }
       ],
-      "scored_lead_id": "scored_e035747536c7293e",
+      "scored_lead_id": "scored_fa0c5c9fa976020b",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -5659,29 +6231,30 @@
       "display_address_zip": "38016",
       "display_assessed_value": null,
       "display_attributes": [
-        "absentee"
+        "absentee",
+        "out_of_state"
       ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "MCGREGOR TANYELL S & JORDAN R",
-      "display_owner_mailing": "2703 PLUM CREEK DR, CORDOVA, TN 38016",
-      "display_owner_mailing_address": "2703 PLUM CREEK DR",
-      "display_owner_mailing_city": "CORDOVA",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38016",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner": "RCAF ACQUISITION TRUST",
+      "display_owner_mailing": "3501 OLYMPUS BLVD 5TH FLOOR, COPPELL, TX 75019",
+      "display_owner_mailing_address": "3501 OLYMPUS BLVD 5TH FLOOR",
+      "display_owner_mailing_city": "COPPELL",
+      "display_owner_mailing_state": "TX",
+      "display_owner_mailing_zip": "75019",
+      "display_owner_type": "TRUST",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 3,
+      "display_score": 5,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -5699,11 +6272,11 @@
       ],
       "score_reasons": [
         {
-          "delta": 3,
+          "delta": 5,
           "factor": "attribute_bonus"
         }
       ],
-      "scored_lead_id": "scored_e60c4f847edf31e7",
+      "scored_lead_id": "scored_df251e8b107265ea",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -5848,6 +6421,150 @@
       "scored_lead_id": "scored_1befc70a7d06b493",
       "stack_contrib_patterns": [
         "tax"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "8512 S WOODLAND ROSE CIR, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "8512 S WOODLAND ROSE CIR",
+      "display_address_zip": "38016",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "REGAN MICHELLE REGAN THOMAS P",
+      "display_owner_mailing": "8512 WOODLAND ROSE CIRS, CORDOVA, TN 38016",
+      "display_owner_mailing_address": "8512 WOODLAND ROSE CIRS",
+      "display_owner_mailing_city": "CORDOVA",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38016",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_096900 A00039",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "096900 A00039",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110712"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_c4ada55efb1e6603",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "8557 N WOODLAND ROSE CIR, MEMPHIS, TN",
+      "display_address_city": "MEMPHIS",
+      "display_address_state": "TN",
+      "display_address_street": "8557 N WOODLAND ROSE CIR",
+      "display_address_zip": "38016",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "COLEMAN JARVIS COLEMAN TYESHA",
+      "display_owner_mailing": "8557 WOODLAND ROSE CIRN, CORDOVA, TN 38016",
+      "display_owner_mailing_address": "8557 WOODLAND ROSE CIRN",
+      "display_owner_mailing_city": "CORDOVA",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38016",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_096900 A00052",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "096900 A00052",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110714"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_dca3747b722ac226",
+      "stack_contrib_patterns": [
+        "lien"
       ],
       "stack_depth": 1
     },
@@ -6267,6 +6984,78 @@
       "stack_depth": 1
     },
     {
+      "display_address": "8378 WILD DUNE LN, BARTLETT, TN",
+      "display_address_city": "BARTLETT",
+      "display_address_state": "TN",
+      "display_address_street": "8378 WILD DUNE LN",
+      "display_address_zip": "38002",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "BRIGHTMAN II ANTHONY W",
+      "display_owner_mailing": "8378 WILD DUNE LN, ARLINGTON, TN 38002",
+      "display_owner_mailing_address": "8378 WILD DUNE LN",
+      "display_owner_mailing_city": "ARLINGTON",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38002",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_B0139V A00020",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "B0139V A00020",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110679"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_c5ab31787cb214eb",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
       "display_address": "3890 ROBIN HILL DR, BARTLETT, TN",
       "display_address_city": "BARTLETT",
       "display_address_state": "TN",
@@ -6345,28 +7134,32 @@
       "display_address_street": "3015 SHADE TREE CV",
       "display_address_zip": "38134",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned",
+        "out_of_state"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "SILER BRADLEY",
-      "display_owner_mailing": "3015 SHADE TREE CV, BARTLETT, TN 38134",
-      "display_owner_mailing_address": "3015 SHADE TREE CV",
-      "display_owner_mailing_city": "BARTLETT",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38134",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner": "PENNYMAC LOAN SERVICES LLC",
+      "display_owner_mailing": "3043 TOWNSGATE RD, WESTLAKE VILLAGE, CA 91361",
+      "display_owner_mailing_address": "3043 TOWNSGATE RD",
+      "display_owner_mailing_city": "WESTLAKE VILLAGE",
+      "display_owner_mailing_state": "CA",
+      "display_owner_mailing_zip": "91361",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 7,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -6382,8 +7175,13 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_f3d537c241eded04",
+      "score_reasons": [
+        {
+          "delta": 7,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_8aefb1dbecb710c3",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -6466,28 +7264,32 @@
       "display_address_street": "5871 MEMPHIS ARLINGTON RD",
       "display_address_zip": "38135",
       "display_assessed_value": null,
-      "display_attributes": [],
+      "display_attributes": [
+        "absentee",
+        "entity_owned",
+        "out_of_state"
+      ],
       "display_deal_path_details": [],
       "display_deal_paths": [],
       "display_doc_types": [
         "sub_trustees_deed"
       ],
-      "display_is_absentee_owner": false,
-      "display_is_out_of_state_owner": false,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": true,
       "display_last_sale_date": null,
       "display_last_sale_price": null,
       "display_lead_status": "REVIEW_REQUIRED",
       "display_match_confidence": 0,
-      "display_owner": "CROSS BRANDIS A",
-      "display_owner_mailing": "5871 MEMPHIS ARLINGTON RD, BARTLETT, TN 38135",
-      "display_owner_mailing_address": "5871 MEMPHIS ARLINGTON RD",
-      "display_owner_mailing_city": "BARTLETT",
-      "display_owner_mailing_state": "TN",
-      "display_owner_mailing_zip": "38135",
-      "display_owner_type": "INDIVIDUAL",
+      "display_owner": "LAKEVIEW LOAN SERVICING LLC",
+      "display_owner_mailing": "4425 PONCE DE LEON BLVD, MIAMI, FL 33146",
+      "display_owner_mailing_address": "4425 PONCE DE LEON BLVD",
+      "display_owner_mailing_city": "MIAMI",
+      "display_owner_mailing_state": "FL",
+      "display_owner_mailing_zip": "33146",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [],
       "display_patterns": [],
-      "display_score": 0,
+      "display_score": 7,
       "display_tier": "Archive",
       "display_title_complexity_tier": "None",
       "display_year_built": null,
@@ -6503,8 +7305,13 @@
       "review_flags": [
         "no_pattern_fired"
       ],
-      "score_reasons": [],
-      "scored_lead_id": "scored_09b8f65b501ec757",
+      "score_reasons": [
+        {
+          "delta": 7,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_ef6be5472ab5cf25",
       "stack_contrib_patterns": [],
       "stack_depth": 0
     },
@@ -6566,6 +7373,78 @@
       "scored_lead_id": "scored_3d6ac52fffb07d3e",
       "stack_contrib_patterns": [
         "foreclosure"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "6559 SUNGATE DRS, BARTLETT, TN",
+      "display_address_city": "BARTLETT",
+      "display_address_state": "TN",
+      "display_address_street": "6559 SUNGATE DRS",
+      "display_address_zip": "38135",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "MIZRAHI ROY YIZCHAK YECHIAV",
+      "display_owner_mailing": "5865 RIDGEWAY CENTER PKWY, MEMPHIS, TN 38120",
+      "display_owner_mailing_address": "5865 RIDGEWAY CENTER PKWY",
+      "display_owner_mailing_city": "MEMPHIS",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38120",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_B0157W F00071",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "B0157W F00071",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110723"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_0a0522ac41b2494c",
+      "stack_contrib_patterns": [
+        "lien"
       ],
       "stack_depth": 1
     },
@@ -7484,6 +8363,222 @@
       "stack_depth": 1
     },
     {
+      "display_address": "8293 PARDUE DR, UNINCORPORATED, TN",
+      "display_address_city": "UNINCORPORATED",
+      "display_address_state": "TN",
+      "display_address_street": "8293 PARDUE DR",
+      "display_address_zip": "38125",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "BROWN QUINCY F",
+      "display_owner_mailing": "8293 PARDUE DR, MEMPHIS, TN 38125",
+      "display_owner_mailing_address": "8293 PARDUE DR",
+      "display_owner_mailing_city": "MEMPHIS",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38125",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_D0242C E00008",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "D0242C E00008",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110721"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_3071259f4decdfa0",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "8124 CONRIDGE DR, UNINCORPORATED, TN",
+      "display_address_city": "UNINCORPORATED",
+      "display_address_state": "TN",
+      "display_address_street": "8124 CONRIDGE DR",
+      "display_address_zip": "38125",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "HENCE CAROLYN",
+      "display_owner_mailing": "8124 CORNRIDGE DR, MRMPHIS, TN 38125",
+      "display_owner_mailing_address": "8124 CORNRIDGE DR",
+      "display_owner_mailing_city": "MRMPHIS",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38125",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_D0242D I00043",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "D0242D I00043",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110722"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_2fa6f1542bb7bea6",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "8080 CONRIDGE CIR, UNINCORPORATED, TN",
+      "display_address_city": "UNINCORPORATED",
+      "display_address_state": "TN",
+      "display_address_street": "8080 CONRIDGE CIR",
+      "display_address_zip": "38125",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "HAYNES JESSICA",
+      "display_owner_mailing": "8080 CONRIDGE DR, MEMPHIS, TN 38125",
+      "display_owner_mailing_address": "8080 CONRIDGE DR",
+      "display_owner_mailing_city": "MEMPHIS",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38125",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_D0242D I00054",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "D0242D I00054",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110720"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_01b928a8c513191c",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
       "display_address": "7873 MEADOW VALE DR, UNINCORPORATED, TN",
       "display_address_city": "UNINCORPORATED",
       "display_address_state": "TN",
@@ -7988,6 +9083,78 @@
       "stack_depth": 1
     },
     {
+      "display_address": "8113 WAVERLY CROSS, GERMANTOWN, TN",
+      "display_address_city": "GERMANTOWN",
+      "display_address_state": "TN",
+      "display_address_street": "8113 WAVERLY CROSS",
+      "display_address_zip": "38138",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "BLEIBEL MOHAMMED",
+      "display_owner_mailing": "8113 WAVERLY XING, GERMANTOWN, TN 38138",
+      "display_owner_mailing_address": "8113 WAVERLY XING",
+      "display_owner_mailing_city": "GERMANTOWN",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38138",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_G0231I A00019",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "G0231I A00019",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110715"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_b2ff3a034cac8253",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
       "display_address": "2080 SPRING HOLLOW LN, GERMANTOWN, TN",
       "display_address_city": "GERMANTOWN",
       "display_address_state": "TN",
@@ -8045,6 +9212,151 @@
       "scored_lead_id": "scored_df255bf810474086",
       "stack_contrib_patterns": [
         "foreclosure"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "9140 CHEATHAM LNN, GERMANTOWN, TN",
+      "display_address_city": "GERMANTOWN",
+      "display_address_state": "TN",
+      "display_address_street": "9140 CHEATHAM LNN",
+      "display_address_zip": "38138",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee",
+        "entity_owned"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "OLD FIELD PARTNERS LLC",
+      "display_owner_mailing": "1955 ARDEN WALK LN, GERMANTOWN, TN 38138",
+      "display_owner_mailing_address": "1955 ARDEN WALK LN",
+      "display_owner_mailing_city": "GERMANTOWN",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38138",
+      "display_owner_type": "ENTITY",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 35,
+      "display_tier": "Low",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_G0243T B00006",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "G0243T B00006",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110716"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 5,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_885643278e43d932",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "9161 OLD GREEN LN, GERMANTOWN, TN",
+      "display_address_city": "GERMANTOWN",
+      "display_address_state": "TN",
+      "display_address_street": "9161 OLD GREEN LN",
+      "display_address_zip": "38138",
+      "display_assessed_value": null,
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_match_confidence": 0,
+      "display_owner": "BLEIBEL MAHER A",
+      "display_owner_mailing": "9161 OLD FIELD LN, GERMANTOWN, TN 38138",
+      "display_owner_mailing_address": "9161 OLD FIELD LN",
+      "display_owner_mailing_city": "GERMANTOWN",
+      "display_owner_mailing_state": "TN",
+      "display_owner_mailing_zip": "38138",
+      "display_owner_type": "INDIVIDUAL",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 33,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "ENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_parcel_G0243T B00017",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": "G0243T B00017",
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110717"
+      ],
+      "review_flags": [],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        },
+        {
+          "delta": 3,
+          "factor": "attribute_bonus"
+        }
+      ],
+      "scored_lead_id": "scored_e21c73c1a06f9709",
+      "stack_contrib_patterns": [
+        "lien"
       ],
       "stack_depth": 1
     },
@@ -13910,7 +15222,7 @@
         "wholesale"
       ],
       "display_doc_types": [
-        "appointment_of_substitute_trustee"
+        "judgment_lien"
       ],
       "display_is_absentee_owner": null,
       "display_is_out_of_state_owner": null,
@@ -13918,74 +15230,13 @@
       "display_last_sale_price": null,
       "display_lead_status": "APPROVED_FOR_DASHBOARD",
       "display_match_confidence": 0,
-      "display_owner": "Truist Bank",
+      "display_owner": "NEW BATH TODAY SAGEHOME BRANDS LLC",
       "display_owner_mailing": "",
       "display_owner_mailing_address": null,
       "display_owner_mailing_city": null,
       "display_owner_mailing_state": null,
       "display_owner_mailing_zip": null,
-      "display_owner_type": "INDIVIDUAL",
-      "display_pattern_set": [
-        "foreclosure"
-      ],
-      "display_patterns": [
-        "foreclosure"
-      ],
-      "display_score": 0,
-      "display_tier": "Archive",
-      "display_title_complexity_tier": "None",
-      "display_year_built": null,
-      "display_years_tax_delinquent": null,
-      "enrichment_status": "UNENRICHED",
-      "evidence_ids": [],
-      "lead_id": "lead_unresolved_26110539",
-      "primary_event_date": "12/23/2026",
-      "primary_parcel_id": null,
-      "primary_source_urls": [
-        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110539"
-      ],
-      "review_flags": [],
-      "score_reasons": [],
-      "scored_lead_id": "scored_ec287ce5c06311e7",
-      "stack_contrib_patterns": [
-        "foreclosure"
-      ],
-      "stack_depth": 1
-    },
-    {
-      "display_address": "",
-      "display_address_city": null,
-      "display_address_state": null,
-      "display_address_street": null,
-      "display_address_zip": null,
-      "display_assessed_value": null,
-      "display_attributes": [],
-      "display_deal_path_details": [
-        {
-          "confidence": "moderate",
-          "path": "wholesale",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_doc_types": [
-        "judgment_lien"
-      ],
-      "display_is_absentee_owner": null,
-      "display_is_out_of_state_owner": null,
-      "display_last_sale_date": null,
-      "display_last_sale_price": null,
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_match_confidence": 0,
-      "display_owner": "judgment_lien against unidentified party",
-      "display_owner_mailing": "",
-      "display_owner_mailing_address": null,
-      "display_owner_mailing_city": null,
-      "display_owner_mailing_state": null,
-      "display_owner_mailing_zip": null,
-      "display_owner_type": "UNKNOWN",
+      "display_owner_type": "ENTITY",
       "display_pattern_set": [
         "lien"
       ],
@@ -13999,23 +15250,20 @@
       "display_years_tax_delinquent": null,
       "enrichment_status": "UNENRICHED",
       "evidence_ids": [],
-      "lead_id": "lead_unresolved_26110679",
-      "primary_event_date": "12/23/2026",
+      "lead_id": "lead_unresolved_26110496",
+      "primary_event_date": "12/22/2026",
       "primary_parcel_id": null,
       "primary_source_urls": [
-        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110679"
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110496"
       ],
-      "review_flags": [
-        "parcel_resolution_review_required",
-        "matched_lead_review_reason:owner_not_on_document"
-      ],
+      "review_flags": [],
       "score_reasons": [
         {
           "delta": 30,
           "factor": "base_JUDGMENT_LIEN"
         }
       ],
-      "scored_lead_id": "scored_3926ab516519a3c8",
+      "scored_lead_id": "scored_03c1705584e26862",
       "stack_contrib_patterns": [
         "lien"
       ],
@@ -14087,6 +15335,553 @@
       "scored_lead_id": "scored_15d306ffc676c850",
       "stack_contrib_patterns": [
         "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "",
+      "display_address_city": null,
+      "display_address_state": null,
+      "display_address_street": null,
+      "display_address_zip": null,
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": null,
+      "display_is_out_of_state_owner": null,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_match_confidence": 0,
+      "display_owner": "judgment_lien against unidentified party",
+      "display_owner_mailing": "",
+      "display_owner_mailing_address": null,
+      "display_owner_mailing_city": null,
+      "display_owner_mailing_state": null,
+      "display_owner_mailing_zip": null,
+      "display_owner_type": "UNKNOWN",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 30,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "UNENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_unresolved_26110725",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": null,
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110725"
+      ],
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:owner_not_on_document"
+      ],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        }
+      ],
+      "scored_lead_id": "scored_325f358d86d7d1f3",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "",
+      "display_address_city": null,
+      "display_address_state": null,
+      "display_address_street": null,
+      "display_address_zip": null,
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": null,
+      "display_is_out_of_state_owner": null,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_match_confidence": 0,
+      "display_owner": "judgment_lien against unidentified party",
+      "display_owner_mailing": "",
+      "display_owner_mailing_address": null,
+      "display_owner_mailing_city": null,
+      "display_owner_mailing_state": null,
+      "display_owner_mailing_zip": null,
+      "display_owner_type": "UNKNOWN",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 30,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "UNENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_unresolved_26110726",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": null,
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110726"
+      ],
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:owner_not_on_document"
+      ],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        }
+      ],
+      "scored_lead_id": "scored_4c361199a92e0f9e",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "",
+      "display_address_city": null,
+      "display_address_state": null,
+      "display_address_street": null,
+      "display_address_zip": null,
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": null,
+      "display_is_out_of_state_owner": null,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_match_confidence": 0,
+      "display_owner": "judgment_lien against unidentified party",
+      "display_owner_mailing": "",
+      "display_owner_mailing_address": null,
+      "display_owner_mailing_city": null,
+      "display_owner_mailing_state": null,
+      "display_owner_mailing_zip": null,
+      "display_owner_type": "UNKNOWN",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 30,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "UNENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_unresolved_26110727",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": null,
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110727"
+      ],
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:owner_not_on_document"
+      ],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        }
+      ],
+      "scored_lead_id": "scored_e451808922ac82f7",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "",
+      "display_address_city": null,
+      "display_address_state": null,
+      "display_address_street": null,
+      "display_address_zip": null,
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": null,
+      "display_is_out_of_state_owner": null,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_match_confidence": 0,
+      "display_owner": "judgment_lien against unidentified party",
+      "display_owner_mailing": "",
+      "display_owner_mailing_address": null,
+      "display_owner_mailing_city": null,
+      "display_owner_mailing_state": null,
+      "display_owner_mailing_zip": null,
+      "display_owner_type": "UNKNOWN",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 30,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "UNENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_unresolved_26110728",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": null,
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110728"
+      ],
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:owner_not_on_document"
+      ],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        }
+      ],
+      "scored_lead_id": "scored_11963ee9b553deb0",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "",
+      "display_address_city": null,
+      "display_address_state": null,
+      "display_address_street": null,
+      "display_address_zip": null,
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": null,
+      "display_is_out_of_state_owner": null,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_match_confidence": 0,
+      "display_owner": "judgment_lien against unidentified party",
+      "display_owner_mailing": "",
+      "display_owner_mailing_address": null,
+      "display_owner_mailing_city": null,
+      "display_owner_mailing_state": null,
+      "display_owner_mailing_zip": null,
+      "display_owner_type": "UNKNOWN",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 30,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "UNENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_unresolved_26110729",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": null,
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110729"
+      ],
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:owner_not_on_document"
+      ],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        }
+      ],
+      "scored_lead_id": "scored_d39fbc75fed6d405",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "",
+      "display_address_city": null,
+      "display_address_state": null,
+      "display_address_street": null,
+      "display_address_zip": null,
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": null,
+      "display_is_out_of_state_owner": null,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_match_confidence": 0,
+      "display_owner": "judgment_lien against unidentified party",
+      "display_owner_mailing": "",
+      "display_owner_mailing_address": null,
+      "display_owner_mailing_city": null,
+      "display_owner_mailing_state": null,
+      "display_owner_mailing_zip": null,
+      "display_owner_type": "UNKNOWN",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 30,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "UNENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_unresolved_26110730",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": null,
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110730"
+      ],
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:owner_not_on_document"
+      ],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        }
+      ],
+      "scored_lead_id": "scored_ecba47a230a71d44",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "",
+      "display_address_city": null,
+      "display_address_state": null,
+      "display_address_street": null,
+      "display_address_zip": null,
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "judgment_lien"
+      ],
+      "display_is_absentee_owner": null,
+      "display_is_out_of_state_owner": null,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_match_confidence": 0,
+      "display_owner": "judgment_lien against unidentified party",
+      "display_owner_mailing": "",
+      "display_owner_mailing_address": null,
+      "display_owner_mailing_city": null,
+      "display_owner_mailing_state": null,
+      "display_owner_mailing_zip": null,
+      "display_owner_type": "UNKNOWN",
+      "display_pattern_set": [
+        "lien"
+      ],
+      "display_patterns": [
+        "lien"
+      ],
+      "display_score": 30,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "UNENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_unresolved_26110731",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": null,
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110731"
+      ],
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:owner_not_on_document"
+      ],
+      "score_reasons": [
+        {
+          "delta": 30,
+          "factor": "base_JUDGMENT_LIEN"
+        }
+      ],
+      "scored_lead_id": "scored_0d20cacfd5229285",
+      "stack_contrib_patterns": [
+        "lien"
+      ],
+      "stack_depth": 1
+    },
+    {
+      "display_address": "",
+      "display_address_city": null,
+      "display_address_state": null,
+      "display_address_street": null,
+      "display_address_zip": null,
+      "display_assessed_value": null,
+      "display_attributes": [],
+      "display_deal_path_details": [
+        {
+          "confidence": "moderate",
+          "path": "wholesale",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_doc_types": [
+        "appointment_of_substitute_trustee"
+      ],
+      "display_is_absentee_owner": null,
+      "display_is_out_of_state_owner": null,
+      "display_last_sale_date": null,
+      "display_last_sale_price": null,
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_match_confidence": 0,
+      "display_owner": "appointment_of_substitute_trustee against unidentified party",
+      "display_owner_mailing": "",
+      "display_owner_mailing_address": null,
+      "display_owner_mailing_city": null,
+      "display_owner_mailing_state": null,
+      "display_owner_mailing_zip": null,
+      "display_owner_type": "UNKNOWN",
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "display_score": 0,
+      "display_tier": "Archive",
+      "display_title_complexity_tier": "None",
+      "display_year_built": null,
+      "display_years_tax_delinquent": null,
+      "enrichment_status": "UNENRICHED",
+      "evidence_ids": [],
+      "lead_id": "lead_unresolved_26110755",
+      "primary_event_date": "12/23/2026",
+      "primary_parcel_id": null,
+      "primary_source_urls": [
+        "https://search.register.shelby.tn.us/search/content.php?inst_num=26110755"
+      ],
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:known_filer_pattern match: mortgage_lender:MORTGAGE LLC"
+      ],
+      "score_reasons": [],
+      "scored_lead_id": "scored_6c7da161a299148b",
+      "stack_contrib_patterns": [
+        "foreclosure"
       ],
       "stack_depth": 1
     },
@@ -15932,15 +17727,15 @@
     }
   ],
   "score_tier_distribution": {
-    "Archive": 115,
-    "Low": 33,
+    "Archive": 136,
+    "Low": 36,
     "Strong": 1,
     "Workable": 92
   },
   "semantic_verdict": "NEEDS_OPERATOR_REVIEW",
   "stack_depth_distribution": {
-    "0": 34,
-    "1": 204,
+    "0": 35,
+    "1": 227,
     "2": 2,
     "3": 1
   },
